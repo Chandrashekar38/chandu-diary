@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Journal | Chandu Diary</title>
+<link rel="stylesheet" href="journal.css">
+<script src="journal.js" defer></script>
+</head>
+<body>
+<header><a href="./">Chandu Diary</a><a href="ideas.html">Public ideas</a></header>
+<main>
+<p class="eyebrow">A page for each day</p>
+<h1>Daily journal</h1>
+<p class="intro">What did you get done? What’s still on your mind?</p>
+<p class="notice">Entries stay in this browser profile. They aren’t published, sent to a server, or synced. Use your own browser profile; clearing site data removes saved entries.</p>
+<noscript>Turn on JavaScript to use this journal. Nothing is saved without it.</noscript>
+<form id="entry" hidden>
+<label for="day">Entry date</label>
+<input id="day" type="date" required>
+<label for="done">Completed today</label>
+<textarea id="done" rows="4" maxlength="20000" placeholder="Finished the regression tests…"></textarea>
+<label for="thoughts">My thoughts</label>
+<textarea id="thoughts" rows="6" maxlength="20000" placeholder="What stood out today?"></textarea>
+<div class="actions"><button type="submit">Save entry</button><button type="button" id="export" class="quiet">Download selected entry</button></div>
+<p id="result" role="status" aria-live="polite"></p>
+</form>
+</main>
+</body>
+</html>
