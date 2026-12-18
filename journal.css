@@ -8,3 +8,8 @@ section[aria-label="Ideas"] article {
 }
 section[aria-label="Ideas"] h2 { margin: .4rem 0 .8rem; line-height: 1.22; }
 section[aria-label="Ideas"] article p { max-width: 65ch; line-height: 1.65; }
+
+.published-journal { margin-block-start: 2.5rem; padding-block-start: 1.4rem; border-top: 1px solid var(--line); }
+.published-journal a, main article a { color: var(--accent); text-underline-offset: .18em; }
+main article h2 { margin-block-start: 1.7em; line-height: 1.2; }
+main article p { max-width: 68ch; }

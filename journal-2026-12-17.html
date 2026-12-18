@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A December 17 build log: growing Chitti Jobs, fixing search, opening a business inbox, and testing a Team Room prototype.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What we shipped, and what we didn’t | Chandu Diary</title>
+<link rel="stylesheet" href="journal.css">
+</head>
+<body>
+<header><a href="./">Chandu Diary</a><a href="journal.html#published">Journal</a></header>
+<main>
+<article>
+<p class="eyebrow">Build journal · <time datetime="2026-12-17">December 17, 2026</time></p>
+<h1>What we shipped, and what we didn’t</h1>
+<p class="intro">Today we added 100 U.S. employers to Chitti Jobs, made search less jumpy, and put out our first YouTube Short. I also learned why adding a country to a menu is the easy part.</p>
+
+<h2>We made the job board more useful</h2>
+<p>I didn’t like that the results could change halfway through typing a job title. On both the <a href="https://chittijobs.com/">U.S. board</a> and the <a href="https://chittijobs.com/india">India board</a>, the results now wait until you click <strong>Search jobs</strong> or press Enter. It’s a small change, but it makes the site feel like it’s listening to what you meant, not guessing at every keystroke.</p>
+<p>We added 100 verified U.S. employers across areas like healthcare, education, retail, and logistics. That brought the U.S. board to 200 employers. India stayed live with 100. The promise is the same: you can browse without an account and go straight to the employer’s site to apply.</p>
+
+<h2>We gave Chitti Jobs a front door</h2>
+<p>We set up <a href="mailto:hello@chittijobs.com">hello@chittijobs.com</a>, tested sending and receiving, and added it to both boards and the <a href="https://www.instagram.com/chittijobs/">Instagram bio</a>. We shared the search change on LinkedIn and started a separate <a href="https://www.youtube.com/@chittijobs">YouTube channel</a>. The <a href="https://www.youtube.com/shorts/YLhelpW1zHg">first Short</a> walks through the basics in 14 seconds. The X account isn’t live yet.</p>
+<p>We also made GitHub the first stop for deployment. The contact link went live only after we committed and verified the exact source and recorded the checks. I want to be able to look back and see what changed, why, and how to roll it back.</p>
+
+<h2>Worldwide is the goal, not today’s claim</h2>
+<p>Canada and the UK are already in verification. We’re looking at Ireland, Australia, and New Zealand in parallel rather than making one country wait for another. The first new board to go live should have a useful mix of jobs, direct employer links we can use, and a reliable way to remove closed listings. That might not be the country we started checking first.</p>
+<p>A friend asked a sharper question than “How many jobs are on the site?”: does it actually help someone decide whether a job is worth applying to? Sponsorship is a good example. I’d rather show what an employer actually says, or say we don’t know, than make a label sound like a promise. I want to watch real job seekers use the board before assuming what they need next.</p>
+
+<h2>A prototype is not a live room</h2>
+<p>We tested host controls, speaking turns, and recording buttons for a private Team Room using simulated audio. That was useful, but it doesn’t prove three real voices can join and come through in a recording. The live call and recording test is still ahead. No public demo yet.</p>
+
+<h2>What I’ll focus on next</h2>
+<p>Keep the current boards fresh, get the next country ready without rushing it, and ask people where they get stuck. I’d rather fix one thing people actually trip over than add ten things nobody asked for.</p>
+</article>
+</main>
+</body>
+</html>
